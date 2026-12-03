@@ -64,6 +64,8 @@ public class CoreUI : ICoreP, IDisposable {
     _attachEvents();
   }
 
+  public void RegisterLocalization() { }
+
   private void _updateMediaItemCommands() {
     ShareMediaItemsCommand.RaiseCanExecuteChanged();
   }
