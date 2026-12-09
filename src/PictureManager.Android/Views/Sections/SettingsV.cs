@@ -62,7 +62,8 @@ public sealed class SettingsV : ScrollView {
     _addViews(container, [
       new TextView(context).BindText(settings, nameof(CommonSettings.TxtJpegQuality), x => x.TxtJpegQuality, x => x, bindings),
       new Slider(context, 80, 95, 1.0).BindProgress(settings, nameof(CommonSettings.JpegQuality), x => x.JpegQuality, (s, v) => s.JpegQuality = v, bindings),
-      new TextView(context).BindText(settings, nameof(CommonSettings.TxtLanguages), x => x.TxtLanguages, x => x, bindings)
+      new TextView(context).BindText(settings, nameof(CommonSettings.TxtLanguages), x => x.TxtLanguages, x => x, bindings),
+      new EditText(context).BindText(settings, nameof(CommonSettings.Languages), x => x.Languages, (s, v) => s.Languages = v, bindings)
     ]);
   }
 
