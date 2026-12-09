@@ -1,4 +1,4 @@
-1.4.0(not released):
+1.4.0:
 	- [B] MediaItem: Removing comment
 	- [B] Duplicated segment size group when segment keywords changed
 	- [B] Missing ruler icon
